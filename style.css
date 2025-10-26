@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: black;
+
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding: 20px 50px;
+    color: black;
+    z-index: 1000;
+    box-shadow: 0 2px 10px #837f8333;
+    text-align: center;
+}
+section{
+    padding: 100px 50px;
+    /* max-width: 1000px; */
+    margin: auto;
+
+ }
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s;
+    font-size: 20px;
+}
+nav  ul a:hover{
+    color: #ff00b3;
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* padding: 20px 60px; */
+}
+
+#hero{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(135deg,#fe9bc3 0%,#9e10f0 100%);
+    text-align: center;
+    padding: 20px;
+    color: white;
+    font-size: 26px;
+    /* background-color: #dc0dce; */
+ }
+ #hero h1{
+    font-size: 60px;
+    opacity: 0;
+ }
+ #hero p{
+  font-size: 80px;
+ }
+
+ .btn{
+    padding: 20px 50px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 24px;
+    border: 1px;
+    color: white;
+    background-color: rgb(255, 160, 203);
+ }
+ #about{
+        padding: 300px 50px;
+        margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+    font-size: 22px;
+    /* gap: 2rem; */
+    /* align-items: center; */
+ }
+#about p{
+   margin-top: -100px;
+}
+ .card1{
+    background: #5c9af6;
+    padding: 70px;
+    border: 1px solid  #00aaff44;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.card1:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px  #0088ff66;
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+}
+#hobbi{
+    padding: 300px 50px;
+    margin: auto;
+}
+#hobbi h1{
+   text-align: center;
+   font-size: 36px;
+   color: white;
+}
+    .card{
+        background: #e188ff;
+        padding: 30px;
+        border: 1px solid  #e9c1ff44;
+        border-radius: 10px;
+        transition: transform 0.3s;
+        text-align: center;
+    }
+    
+    .card:hover{
+        transform: scale(1.05);
+        box-shadow: 0 0 15px  hsla(241, 100%, 50%, 0.4);
+    }
+#dream{
+    padding: 300px 50px;
+    margin: auto;
+    background-color: white;
+}
+#dream h1{
+    text-align: center;
+    font-size: 30px;
+    text-align: center;
+}
+.dream1{
+    width: 800px;
+    height: 100px;
+    background-color: #fabcd5;
+    border-radius: 20px;
+    margin-left: 230px;
+    color: black;
+    margin-top: 100px;
+    padding-top: 30px;
+ padding-left: 40px;
+}
+
+#hopes{
+    padding: 300px 50px;
+    margin: auto;
+    background: linear-gradient(skyblue,rgb(247, 189, 255));
+    text-align: center;
+}
+
+#hopes h1{
+   text-align: center;
+   color: black;
+   font-size: 36px;
+}
+
+.hopes1{
+    margin-left: 330px;
+   width: 650px;
+   height: 300px;
+   border: 1px ;
+   border-radius: 20px;
+   background-color: white;
+   padding-top: 40px;
+   border-top:10px solid rgb(250, 84, 198) ;
+}
+
+h2{
+    color: rgb(117, 117, 255);
+}
